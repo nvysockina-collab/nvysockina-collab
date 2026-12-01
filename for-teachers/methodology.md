@@ -90,3 +90,5 @@
 💻 **GitHub проекта:** [nvysockina-collab.github.io/physics-site](https://nvysockina-collab.github.io/physics-site/)
 *С уважением и благодарностью за ваш труд,*  
 *Надежда Высочкина*
+---
+[← Вернуться на главную страницу сайта](https://nvysockina-collab.github.io/physics-site/)
